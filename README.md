@@ -1,6 +1,4 @@
 <div align="center">
-  
-# 👋 Hi, I'm Nadhif
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A855F7&center=true&vCenter=true&width=940&lines=Full+Stack+Developer;Open+Source+Enthusiast;Problem+Solver;Always+Learning+New+Things" alt="Typing SVG" />
 
@@ -16,7 +14,7 @@
 ## 🚀 About Me
 
 <div align="justify">
-I'm Nadhif, an Informatics Engineering student at Nahdlatul Ulama Islamic University in Jepara who is passionate about creating elegant and functional digital solutions. My coding journey started from simple curiosity, which has now evolved into a dedication to mastering clean and scalable software architecture. Currently, I’m exploring full-stack development with a focus on Laravel and JavaScript technologies, supported by a solid understanding of MySQL and Git. I’m looking for an internship opportunity in Software Engineering, where I can contribute to a dynamic team, apply my technical skills, and learn from experienced professionals. I also go by the name “ustadzCoding-Dev”, a personal brand that reflects my background in both technology and pesantren life blending logic with values to build meaningful digital creations. Let’s connect to collaborate, share ideas, or build something impactful together!
+A Computer Science student at Nahdlatul Ulama Islamic University of Jepara. Interested in full-stack development (Node.js, MongoDB, Vue.js), software quality assurance (QA), and currently studying penetration testing in the field of cybersecurity. Experienced in leading medium-scale projects with clean and scalable code, based on QA principles (test design, bug reporting, quality-oriented development). Open to collaboration.
 </div>
 
 ---
