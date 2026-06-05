@@ -11,7 +11,7 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 <div align="justify">
 A Computer Science student at Nahdlatul Ulama Islamic University of Jepara. Interested in full-stack development (Node.js, MongoDB, Vue.js), software quality assurance (QA), and currently studying penetration testing in the field of cybersecurity. Experienced in leading medium-scale projects with clean and scalable code, based on QA principles (test design, bug reporting, quality-oriented development). Open to collaboration.
@@ -19,7 +19,7 @@ A Computer Science student at Nahdlatul Ulama Islamic University of Jepara. Inte
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -57,7 +57,7 @@ A Computer Science student at Nahdlatul Ulama Islamic University of Jepara. Inte
 
 ---
 
-## 📫 Let's Connect!
+## Let's Connect!
 
 <div align="center">
 
@@ -70,7 +70,7 @@ I'm always interested in collaborating on interesting projects or discussing new
 
 ---
 
-### 💡 *"Code is like humor. When you have to explain it, it's bad."* – Cory House
+### *"Code is like humor. When you have to explain it, it's bad."* – Cory House
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ustadzCoding-dev&color=blueviolet&style=for-the-badge)
 
