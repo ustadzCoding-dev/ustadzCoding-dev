@@ -1,6 +1,6 @@
 <div align="center">
 
-# AFRIZAL ILZA MUNADHIF
+# GIXNEXUS
 
 <!-- Monospace Typewriter Console -->
 <a href="https://git.io/typing-svg">
