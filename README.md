@@ -37,7 +37,7 @@ A Software Developer with practical experience in backend engineering, web appli
 - **Mobile & Modern Web:** Flutter & Dart mobile development, Vue 3 (Inertia.js), Next.js, and programmatic document automation.
 
 **Background & Work Availability:**  
-Currently a final-year Informatics Engineering student at UNISNU Jepara enrolled in the Executive/Weekend program (classes strictly on Saturdays & Sundays). Having finalized my undergraduate thesis draft on edge AI inference, I am **fully available for full-time on-site or hybrid roles from Monday to Friday**.
+Currently a final-year Informatics Engineering student at UNISNU Jepara. Having finalized my undergraduate thesis draft on edge AI inference.
 
 ---
 
