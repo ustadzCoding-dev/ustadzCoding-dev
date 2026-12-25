@@ -4,7 +4,7 @@
 
 <!-- Monospace Typewriter Console -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=1200&color=38BDF8&center=true&vCenter=true&width=820&lines=%E2%9D%AF_+Building+scalable+backends+%26+resilient+RESTful+APIs;%E2%9D%AF_+Automated+QA+testing+pipelines+%26+defect+tracking;%E2%9D%AF_+Sub-2ms+Edge+AI+inference+on+commodity+CPUs+(ONNX+Runtime);%E2%9D%AF_+Fault-tolerant+transaction+architectures+%26+zero-loss+DLQ;%E2%9D%AF_+Offline-first+mobile+engineering+(Flutter+%26+Dart);%E2%9D%AF_+Analytical+mindset+%26+fast+learning+accelerated+by+AI;%E2%9D%AF_+Available+Full-Time+Monday-Friday+(UNISNU+Executive+R2)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=1200&color=38BDF8&center=true&vCenter=true&width=820&lines=%E2%9D%AF_+Building+scalable+backends+%26+resilient+RESTful+APIs;%E2%9D%AF_+Automated+QA+testing+pipelines+%26+defect+tracking;%E2%9D%AF_+Sub-2ms+Edge+AI+inference+on+commodity+CPUs+(ONNX+Runtime);%E2%9D%AF_+Fault-tolerant+transaction+architectures+%26+zero-loss+DLQ;%E2%9D%AF_+Offline-first+mobile+engineering+(Flutter+%26+Dart);%E2%9D%AF_+Analytical+mindset+%26+fast+learning+accelerated+by+AI" alt="Typing SVG" />
 </a>
 
 <!-- Quick Telemetry Status Matrix -->
@@ -12,7 +12,6 @@
   <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-0D1117?style=flat-square&logo=statuspage&logoColor=10B981" alt="Status" />
   <img src="https://img.shields.io/badge/LOCATION-INDONESIA_(UTC%2B7)-0D1117?style=flat-square&logo=googleearth&logoColor=38BDF8" alt="Location" />
   <img src="https://img.shields.io/badge/SCHEDULE-MON--FRI_FULL--TIME-0D1117?style=flat-square&logo=clockify&logoColor=38BDF8" alt="Schedule" />
-  <img src="https://img.shields.io/badge/EDUCATION-UNISNU_EXECUTIVE_R2-0D1117?style=flat-square&logo=gitbook&logoColor=F8FAFC" alt="Education" />
 </p>
 
 <!-- Connectivity Badges -->
